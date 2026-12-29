@@ -28,12 +28,6 @@ export function Team() {
       role: "geoF",
     },
     {
-      id: 3,
-      image: "/marcio.png",
-      name: "Márcio Lourenço",
-      role: "mathM",
-    },
-    {
       id: 4,
       image: "/fatima.jpg",
       name: "Fátima Moreno",
